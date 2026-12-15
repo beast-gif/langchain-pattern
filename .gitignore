@@ -3,8 +3,17 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# virtual environments
 .venv/
+venv/
+env/
+
+# secrets and local runs
 .env
+runs/
+try_run.py
+
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/

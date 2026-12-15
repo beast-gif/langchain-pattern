@@ -43,6 +43,16 @@ dev = [
 [tool.hatch.build.targets.wheel]
 packages = ["src/langchain_pattern"]
 
+[tool.hatch.build.targets.sdist]
+# only these go into the source archive (never venv/, runs/, data files)
+include = [
+    "src/langchain_pattern",
+    "tests",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
