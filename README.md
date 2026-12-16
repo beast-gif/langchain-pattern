@@ -10,6 +10,20 @@ Find which texts are alike, and explain **what they share, what they both lack, 
 - **Reproducible and resumable:** comparison is plain matrix arithmetic; schema and profiles are checkpointed.
 - **Works with any LangChain chat model and embeddings**, as a `Runnable` and as an agent `Tool`.
 
+## The problem with RAG
+
+A retrieval-augmented generation (RAG) app looks up passages before answering a question. When it ranks passages by topic or wording, it can miss a useful idea described in a different setting.
+
+For example, you might ask how to make a campus delivery service faster. A passage about manufacturing has a useful rule: remove unnecessary steps before speeding things up. That same rule could help you simplify checkout or pickup for your delivery service.
+
+## How PatternFinder helps
+
+1. **Find the patterns.** A chat model reads a sample of your documents and names recurring approaches, such as *remove unnecessary steps before optimizing*.
+2. **Score the passages.** The model scores each passage on those patterns and supplies short quotes as evidence.
+3. **Use the scores for retrieval.** A RAG app can identify which patterns would help answer a question, then retrieve passages that score highly on those patterns. It can do this without embeddings.
+
+PatternFinder provides the scoring and comparison. Your RAG app decides which passages to give the model when it writes an answer.
+
 ## Install
 
 ```bash
