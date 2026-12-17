@@ -149,6 +149,7 @@ pytest
 
 - Sai Amrith Reddy
 - Jai Akash
+- Praneel N
 
 ## License
 
